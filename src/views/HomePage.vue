@@ -4,17 +4,24 @@
     <div class="container">
       <h1>ยินดีต้อนรับสู่กิจกรรมนักเรียน</h1>
       <p>เลือกดูข้อมูลกิจกรรมที่คุณสนใจได้เลย!</p>
+      
       <div class="btn-group">
         <router-link to="/info" class="btn">ดูข้อมูลกิจกรรม</router-link>
         <router-link to="/contact" class="btn">ติดต่อเรา</router-link>
         <router-link to="/register" class="btn">สมัครสมาชิก</router-link>
+        
       </div>
+      <VisitorCounter />
     </div>
+    
     <div class="shape shape1"></div>
     <div class="shape shape2"></div>
+    
   </div>
 </template>
-
+<script setup>
+import VisitorCounter from './VisitorCounter.vue'
+</script>
 <style scoped>
 .bg {
   min-height: 100vh;
