@@ -1,0 +1,7 @@
+{
+  "name": "Athip",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
